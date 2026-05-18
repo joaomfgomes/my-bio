@@ -27,6 +27,12 @@ a {
   text-decoration: none;
 }
 
+a:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
 /* Layout */
 
 .container {
@@ -98,10 +104,6 @@ main {
   flex-direction: column;
 }
 
-.entry {
-  padding: 0;
-}
-
 .entry-header {
   display: flex;
   justify-content: space-between;
@@ -139,25 +141,6 @@ main {
   border: none;
   border-top: 1px solid var(--divider);
   margin: 1.75rem 0;
-}
-
-/* Badge */
-
-.badge {
-  position: fixed;
-  bottom: 1.4rem;
-  left: 1.4rem;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  background-color: #1C1C1C;
-  color: #fff;
-  font-size: 14px;
-  font-weight: 600;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-decoration: none;
 }
 
 /* Responsive */
